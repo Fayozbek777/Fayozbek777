@@ -103,8 +103,8 @@
 ## 🌐 Languages
 
 * 🇺🇿 **Uzbek** — Native
-* 🇷🇺 **Russian** — B1
-* 🇬🇧 **English** — B2
+* 🇷🇺 **Russian** — C1
+* 🇬🇧 **English** — C1 (Pre-IELTS)
 
 ---
 
