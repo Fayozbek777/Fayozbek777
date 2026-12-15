@@ -11,7 +11,7 @@
 <p align="center">
   <a href="mailto:fayozbekbaxromov9@gmail.com"><img src="https://img.shields.io/badge/Gmail-0f0f11?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
   <a href="https://t.me/fyzz_02"><img src="https://img.shields.io/badge/Telegram-0f0f11?style=for-the-badge&logo=telegram&logoColor=26A5E4" /></a>
-  <a href="https://drive.google.com/file/d/1Dy9rQPG8vqsm0cN_Jab8zCYJ48P2R0vN/view?usp=drivesdk">
+  <a href="https://drive.google.com/file/d/1M2UqfHOJbrCxkOR3ExOD3ubduYyX9RZY/view?usp=sharing">
     <img src="https://img.shields.io/badge/Resume-0f0f11?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" />
   </a>
 </p>
