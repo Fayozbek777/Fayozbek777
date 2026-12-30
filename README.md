@@ -1,34 +1,20 @@
 <div align="center">
-
-# Fayozbek Baxromov
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1200&color=9933FF&center=true&vCenter=true&width=560&lines=React+%2F+TypeScript+%2F+Zustand;Python+%2F+Django+%2F+SQL;Web+Security+%26+Penetration+Testing" alt="typing animation" />
-
-<br>
-
-**Tashkent, Uzbekistan** · **Hybrid**
-
-<p align="center">
-  <a href="mailto:fayozbekbaxromov9@gmail.com"><img src="https://img.shields.io/badge/Gmail-0f0f11?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
-  <a href="https://t.me/fyzz_02"><img src="https://img.shields.io/badge/Telegram-0f0f11?style=for-the-badge&logo=telegram&logoColor=26A5E4" /></a>
-  <a href="https://drive.google.com/file/d/1M2UqfHOJbrCxkOR3ExOD3ubduYyX9RZY/view?usp=sharing">
-    <img src="https://img.shields.io/badge/Resume-0f0f11?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" />
-  </a>
-</p>
-
-</div>
-
-### 👾 Contributions Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fayozbek777/Fayozbek777/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fayozbek777/Fayozbek777/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/Fayozbek777/Fayozbek777/output/github-contribution-grid-snake.svg" width="100%">
+ <picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=fayozbek777&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=fayozbek777&mode=dark&v=2026-11-11" width="100%" alt="About Fayozbek: Full-Stack Developer and Web Security Enthusiast" />
 </picture>
 
-</div>
+ 
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=fayozbek777"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=fayozbek777&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209317764%3Fu%3D93b11345a33fa0dc6b7a463fe245d0d9a5a1dda8%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=fayozbek777&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209317764%3Fu%3D93b11345a33fa0dc6b7a463fe245d0d9a5a1dda8%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Fayozbek's projects" />
+</picture></a>
 
----
+ 
+
+
+
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -71,32 +57,21 @@
 </p>
 
 ---
+## Selected Work
 
-## 🚀 Projects
+<div align="center">
 
-### 🏥 Medicine Landing — Drug Buyback Center
-> *Commercial landing page for a service that legally buys back expensive unused medications from the public (including oncology segment).*
+<a href="https://продатьлекарства.рф"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fayozbek777&i=0&r=medicine-landing&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=fayozbek777&i=0&r=medicine-landing&mode=dark&v=2026-11-11" width="49%" alt="Medicine Landing: client landing page" /></picture></a> <a href="https://сила-родины.рф"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fayozbek777&i=1&r=SVO-contracts&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=fayozbek777&i=1&r=SVO-contracts&mode=dark&v=2026-11-11" width="49%" alt="SVO-contracts: client landing page" /></picture></a>
+<a href="https://intern-crm-task.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fayozbek777&i=2&r=intern-crm-task&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=fayozbek777&i=2&r=intern-crm-task&mode=dark&v=2026-11-11" width="49%" alt="Intern CRM Task" /></picture></a> <a href="https://pdp-student-portal.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=fayozbek777&i=3&r=pdp-student-portal&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=fayozbek777&i=3&r=pdp-student-portal&mode=dark&v=2026-11-11" width="49%" alt="PDP Student Portal" /></picture></a>
 
-* 🛠 **Stack & Tools:** `HTML5` · `CSS3` · `JavaScript` · `Font Awesome` · `Git` · `Timeweb` · `Kwork` (Order: #63772755)
+</div>
 
-* 💼 **Business Goal:** Creating a transparent UX interface that helps users quickly and securely evaluate the value of leftover medications and recover part of their costs.
+## Activity
 
-* 🌐 **Deployment & Hosting:** Project fully configured, linked to a commercial domain, and deployed on Timeweb hosting.
-
----
-
-### 🏍 My Mustang — Scooter & Bike Rental Platform
-> *High-load transport sharing service in Tashkent with a focus on custom UX and smooth interface.*
-
-* 🛠 **Stack:** `React 18` · `React Router` · `Redux Toolkit` · `Tailwind CSS` · `Telegram Bot API` · `JWT` · `Python (Flask)` · `REST API`
-
-* 🌍 **Internationalization:** Developed and implemented full multi-language interface (supporting 5 languages).
-
-* 🤖 **Integration:** Configured instant synchronization with Telegram API for automatic processing of incoming requests, bookings, and notifications.
-
-* 📊 **Admin Panel:** Developed a secure administrative panel for complete content management, tariff control, and monitoring of the current transport fleet.
-
-* 📱 **Responsiveness:** Interface grid fully optimized for mobile devices, tablets, and desktops.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=fayozbek777&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=fayozbek777&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
 ---
 
@@ -107,11 +82,6 @@
 * 🇬🇧 **English** — C1 (Pre-IELTS)
 
 ---
-
 <div align="center">
-
 ### 💬 "Code is poetry. Security is discipline."
-
-<img src="https://komarev.com/ghpvc/?username=Fayozbek777&color=9933FF&style=flat-square&label=Profile+Views" alt="Profile views" />
-
 </div>
