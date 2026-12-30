@@ -83,5 +83,5 @@
 
 ---
 <div align="center">
-### 💬 "Code is poetry. Security is discipline."
+  💬  Code is poetry. Security is discipline. 
 </div>
