@@ -1,7 +1,7 @@
 <div align="center">
  <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=fayozbek777&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=fayozbek777&mode=dark&v=2026-11-11" width="100%" alt="About Fayozbek: Full-Stack Developer and Web Security Enthusiast" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=fayozbek777&mode=dark&v=2026-11-11" width="100%" alt="About Fayozbek: Full-Stack Developer at Cloudplus | Custom CRM/ERP, AI & Business Automation" />
 </picture>
 
  
