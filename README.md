@@ -15,47 +15,44 @@
 
 
 </div>
+ 
+### Frontend Development
 
-## 🛠️ Tech Stack
+![Next.js](https://img.shields.io/badge/Next.js-0f0f0f?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-0f0f0f?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0f0f0f?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0f0f0f?style=for-the-badge&logo=javascript&logoColor=white)
+ 
 
-### 🌐 Frontend & Core
-<p align="left">
-  <img src="https://img.shields.io/badge/React_18-0f0f11?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/TypeScript-0f0f11?style=for-the-badge&logo=typescript&logoColor=63DCFB" />
-  <img src="https://img.shields.io/badge/Zustand-0f0f11?style=for-the-badge&logo=redux&logoColor=764ABC" />
-  <img src="https://img.shields.io/badge/Tilda-0f0f11?style=for-the-badge&logo=tildapublishing&logoColor=FFA500" />
-</p>
+###   State Management & Architecture
 
-### 🎨 UI & Animations
-<p align="left">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0f0f11?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
-  <img src="https://img.shields.io/badge/Bootstrap-0f0f11?style=for-the-badge&logo=bootstrap&logoColor=7952B3" />
-  <img src="https://img.shields.io/badge/Material_UI-0f0f11?style=for-the-badge&logo=mui&logoColor=007FFF" />
-  <img src="https://img.shields.io/badge/SCSS-0f0f11?style=for-the-badge&logo=sass&logoColor=CC6699" />
-<!-- Chrome DevTools (адаптивный режим) -->
-<img src="https://img.shields.io/badge/Responsive-0f0f11?style=for-the-badge&logo=googlechrome&logoColor=4285F4" />
-</p>
+![Zustand](https://img.shields.io/badge/Zustand-0f0f0f?style=for-the-badge)
+![RTK Query](https://img.shields.io/badge/RTK%20Query-0f0f0f?style=for-the-badge&logo=redux&logoColor=white)
+![FSD](https://img.shields.io/badge/Feature%20Sliced%20Design-0f0f0f?style=for-the-badge)
 
-### ⚙️ Backend & API
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-0f0f11?style=for-the-badge&logo=python&logoColor=3776AB" />
-  <img src="https://img.shields.io/badge/Django-0f0f11?style=for-the-badge&logo=django&logoColor=092E20" />
-  <img src="https://img.shields.io/badge/SQL-0f0f11?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
-  <img src="https://img.shields.io/badge/REST_API-0f0f11?style=for-the-badge&logo=fastapi&logoColor=009688" />
-  <img src="https://img.shields.io/badge/Supabase-0f0f11?style=for-the-badge&logo=supabase&logoColor=3ECF8E" />
-  <img src="https://img.shields.io/badge/Firebase-0f0f11?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
-</p>
+###   Backend Development
 
-### 🛡️ Pentesting & Security
-<p align="left">
-  <img src="https://img.shields.io/badge/Kali_Linux-0f0f11?style=for-the-badge&logo=kalilinux&logoColor=557C94" />
-  <img src="https://img.shields.io/badge/Burp_Suite-0f0f11?style=for-the-badge&logo=burpsuite&logoColor=FF6633" />
-  <img src="https://img.shields.io/badge/Nmap-0f0f11?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Ffuf-0f0f11?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/SQLmap-0f0f11?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/XSS-0f0f11?style=for-the-badge&logo=owasp&logoColor=white" />
-</p>
+![Python](https://img.shields.io/badge/Python-0f0f0f?style=for-the-badge&logo=python&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-0f0f0f?style=for-the-badge&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-0f0f0f?style=for-the-badge&logo=fastapi&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-0f0f0f?style=for-the-badge&logo=celery&logoColor=white)
 
+### Databases & Storage
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0f0f0f?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-0f0f0f?style=for-the-badge&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-0f0f0f?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-0f0f0f?style=for-the-badge&logo=firebase&logoColor=white)
+
+###   Web Security
+
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-0f0f0f?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-0f0f0f?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-0f0f0f?style=for-the-badge)
+![ffuf](https://img.shields.io/badge/ffuf-0f0f0f?style=for-the-badge)
+![sqlmap](https://img.shields.io/badge/sqlmap-0f0f0f?style=for-the-badge)
+![XSS Testing](https://img.shields.io/badge/XSS%20Testing-0f0f0f?style=for-the-badge)
+![SQL Injection](https://img.shields.io/badge/SQL%20Injection-0f0f0f?style=for-the-badge)
 ---
 ## Selected Work
 
